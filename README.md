@@ -357,8 +357,3 @@ I would add five advanced features over time:
 
 [Vastu Purusha Mandala Architecture | MyVaastu](https://images.openai.com/static-rsc-4/ibGbp3CZ802FvWQu7vddVmFnyq73m4xifmP6xcfBP0e9ieRrN346III8NZhXpUnodjw7GZKT8SqgD4s1TjU1eBn19WShMgKCNyfa1EJApx1W-NUlCKN81kPcEkHzEF4-du1Ecl1R1yq46guRya92lzBC8QDCkfgFmT35ULSwbmc?purpose=inline)
 
-16
-
-**My strongest recommendation:** Build the Vastu knowledge database first, followed by the rule engine and then the visual house designer. This will make the project more than just another floor-plan drawing application.
-
-I can next develop the actual working starter code for this GitHub project, including the Python Vastu engine, JSON database and interactive house-planning interface.
