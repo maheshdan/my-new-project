@@ -1,4 +1,4 @@
-# my-new-project
+# Vastu Home
 Building AI Course Project
 # **Project: Vastu – Design Your Dream Home**
 
